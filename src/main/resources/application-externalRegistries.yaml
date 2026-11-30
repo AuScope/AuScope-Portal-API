@@ -12,6 +12,6 @@ csw:
         recordInformationUrl: "https://geonetwork.nci.org.au/geonetwork/srv/eng/catalog.search#/metadata/%1$s"
         title: NCI Data Portal
         serverType: Default
-        pageSize: 500
+        pageSize: 200
 
  
