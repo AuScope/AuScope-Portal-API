@@ -59,7 +59,7 @@ AuScope-Portal-API,org.auscope.portal.server.config,ProfilePortal,20,0,0,0,5,0,3
 AuScope-Portal-API,org.auscope.portal.server.config,AuscopeRegistries,18,0,0,0,6,0,4,0,4,0
 AuScope-Portal-API,org.auscope.portal.server.config,ConversionConfig,29,0,0,0,9,0,3,0,3,0
 AuScope-Portal-API,org.auscope.portal.server.config,AbstractBasePortalProfile,172,0,16,0,38,0,11,0,3,0
-AuScope-Portal-API,org.auscope.portal.server.config,AppContext,732,0,16,0,151,0,57,0,49,0
+AuScope-Portal-API,org.auscope.portal.server.config,AppContext,722,0,16,0,148,0,56,0,48,0
 AuScope-Portal-API,org.auscope.portal.server.config,ExtraVocabularies,111,0,0,0,13,0,13,0,13,0
 AuScope-Portal-API,org.auscope.portal.server.config,LayerFactory,1941,0,178,0,469,0,148,0,44,0
 AuScope-Portal-API,org.auscope.portal.server.config,LayerFactory.wfsRec,13,0,0,0,3,0,1,0,1,0
@@ -285,7 +285,7 @@ AuScope-Portal-API,org.auscope.portal.server.web.service,SimpleFeatureProperty,6
 AuScope-Portal-API,org.auscope.portal.server.web.service,MineralTenementService,42,0,2,0,12,0,5,0,4,0
 AuScope-Portal-API,org.auscope.portal.server.web.service,PortalUserDetailsService,160,0,14,0,39,0,12,0,5,0
 AuScope-Portal-API,org.auscope.portal.server.web.service,SeismicSurveyWMSService,0,52,0,0,0,14,0,2,0,2
-AuScope-Portal-API,org.auscope.portal.server.web.service,NVCLDataService,460,274,46,16,99,65,34,9,7,5
+AuScope-Portal-API,org.auscope.portal.server.web.service,NVCLDataService,468,274,48,16,101,65,35,9,7,5
 AuScope-Portal-API,org.auscope.portal.server.web.service,UniqueNameService,118,0,10,0,26,0,10,0,5,0
 AuScope-Portal-API,org.auscope.portal.server.web.service,GraceService,132,0,0,0,20,0,7,0,7,0
 AuScope-Portal-API,org.auscope.portal.server.web.service,NVCLDataService.DatasetCollection,3,0,0,0,1,0,1,0,1,0
