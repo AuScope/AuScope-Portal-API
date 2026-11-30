@@ -53,8 +53,10 @@ import org.apache.http.client.utils.URIBuilder;
 @Service
 public class NVCLDataService {
     protected final Log log = LogFactory.getLog(getClass());
-    @Autowired
+
+    @Autowired(required = false)
     private MailSender mailSender;
+
     private HttpServiceCaller httpServiceCaller;
     private NVCLDataServiceMethodMaker methodMaker;
 	class Dataset{
@@ -108,10 +110,14 @@ public class NVCLDataService {
         msg.setSubject("TsgFileDownloadService");
         msg.setText(msgHeader + retTsgFileUrls);
 
-        try {
-            this.mailSender.send(msg);
-        } catch (Exception ex) {
-            System.out.println("TsgFileDownloadService: Sending of email notification failed for id [" + email + "]."+ ex.toString());
+        if (this.mailSender != null) {
+            try {
+                this.mailSender.send(msg);
+            } catch (Exception ex) {
+                log.error("Failed to send email notification to [" + email + "].", ex);
+            }
+        } else {
+            log.warn("TsgFileDownloadService: Email notification not sent because SMTP is not configured.");
         }
     }
     public String getTsgDownloadServiceMsg() {
