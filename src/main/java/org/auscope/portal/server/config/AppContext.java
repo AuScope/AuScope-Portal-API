@@ -96,9 +96,6 @@ public class AppContext {
 
     protected final Log logger = LogFactory.getLog(getClass());
 
-    @Value("${smtp.server}")
-    private String smtpServer;
-
     @Value("${frontEndUrl}")
     private String frontEndUrl;
 
@@ -121,13 +118,6 @@ public class AppContext {
     @Autowired
     private ArrayList<KnownLayer> knownTypes;
  
-    
-    @Bean
-    public MailSender mailSender() {
-        JavaMailSenderImpl mailSender = new JavaMailSenderImpl();
-        mailSender.setHost(smtpServer);
-        return mailSender;
-    }
     
     @Bean
     public WFSGetFeatureMethodMaker methodMaker() {
