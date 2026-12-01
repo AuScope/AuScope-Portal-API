@@ -57,6 +57,8 @@ public class NVCLDataService {
     @Autowired(required = false)
     private MailSender mailSender;
 
+    @Value("${portalAdminEmail}") String adminEmail;
+
     private HttpServiceCaller httpServiceCaller;
     private NVCLDataServiceMethodMaker methodMaker;
 	class Dataset{
@@ -105,7 +107,7 @@ public class NVCLDataService {
         }
         String msgHeader = "This is your query result for TsgFiles. If you have downloaded it successfully, please ignore this email. Otherwise, please copy the URLs behind \"----\" line to your professional download manager tools(etc. Chrono) to download.\n------------------------\n";
         SimpleMailMessage msg = new SimpleMailMessage();
-        msg.setFrom("cg-admin@csiro.au");
+        msg.setFrom(adminEmail);
         msg.setTo(email);
         msg.setSubject("TsgFileDownloadService");
         msg.setText(msgHeader + retTsgFileUrls);
