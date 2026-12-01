@@ -285,7 +285,7 @@ AuScope-Portal-API,org.auscope.portal.server.web.service,SimpleFeatureProperty,6
 AuScope-Portal-API,org.auscope.portal.server.web.service,MineralTenementService,42,0,2,0,12,0,5,0,4,0
 AuScope-Portal-API,org.auscope.portal.server.web.service,PortalUserDetailsService,160,0,14,0,39,0,12,0,5,0
 AuScope-Portal-API,org.auscope.portal.server.web.service,SeismicSurveyWMSService,0,52,0,0,0,14,0,2,0,2
-AuScope-Portal-API,org.auscope.portal.server.web.service,NVCLDataService,468,274,48,16,101,65,35,9,7,5
+AuScope-Portal-API,org.auscope.portal.server.web.service,NVCLDataService,469,274,48,16,101,65,35,9,7,5
 AuScope-Portal-API,org.auscope.portal.server.web.service,UniqueNameService,118,0,10,0,26,0,10,0,5,0
 AuScope-Portal-API,org.auscope.portal.server.web.service,GraceService,132,0,0,0,20,0,7,0,7,0
 AuScope-Portal-API,org.auscope.portal.server.web.service,NVCLDataService.DatasetCollection,3,0,0,0,1,0,1,0,1,0
